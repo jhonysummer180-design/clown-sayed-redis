@@ -1,0 +1,9 @@
+{
+  "source_file": "redis-scan-1.xml",
+  "source_path": "/root/scanner/connection_test/scan/redis-scan-1.xml",
+  "scan_start": "2025-10-17T11:02:54Z",
+  "scan_start_epoch": 1760698974,
+  "extracted_at": "2025-10-17T12:57:24.165339Z",
+  "targets_count": 0,
+  "targets": []
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.94SVN scan initiated Fri Oct 17 11:06:08 2025 as: nmap -p 6379 -sS -T4 -&#45;open -oA redis-scan 46.191.0.0/26 -->
+<nmaprun scanner="nmap" args="nmap -p 6379 -sS -T4 -&#45;open -oA redis-scan 46.191.0.0/26" start="1760699168" startstr="Fri Oct 17 11:06:08 2025" version="7.94SVN" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="1" services="6379"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<runstats><finished time="1760699194" timestr="Fri Oct 17 11:06:34 2025" summary="Nmap done at Fri Oct 17 11:06:34 2025; 64 IP addresses (0 hosts up) scanned in 26.10 seconds" elapsed="26.10" exit="success"/><hosts up="0" down="64" total="64"/>
+</runstats>
+</nmaprun>
